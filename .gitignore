@@ -1,0 +1,13 @@
+# Game inputs, outputs, private saves and machine state
+*.nds
+*.srl
+*.sav
+*.dsv
+*.state
+*.narc
+*.bin
+*.elf
+*.o
+*.bsdiff
+*.zip
+__pycache__/

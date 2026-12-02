@@ -1,0 +1,223 @@
+{
+  "snapshot": "R17 pre-Boundless; source-only private archive prepared 2026-12-02",
+  "historical_checkpoints": {
+    "CP04": {
+      "sha256": "7c1639910c60ca54bc145b52060bf267ab1affa6dff6cf8f9c235fa93f7fdd44",
+      "file": "PWT_R16_Battle_AI_Integration_CP04_2026-11-27.zip"
+    },
+    "CP07": {
+      "sha256": "9114db5cc7fbd25f3195add553fd83bc0f9e796c9d3dc9b01ec85b5235d3f2cd",
+      "file": "PWT_R16_Battle_AI_Integration_CP07_2026-11-28.zip"
+    }
+  },
+  "verified_optimized_rom_sha256": "bab3a27f90d2b13ddf2df2cd9576682ce7edc10dc105ea274ad5e66a52c30cba",
+  "verified_overlay170_sha256": "6052f76c12ea6172e5886c5321179d5b84307081a2ccb5aa600e0d7a373b4a2a",
+  "historical_elf_sha256": "4f66305d4ec76166078f2ffe5cb4bd433826b82ba324b688bc3186ec5343f857",
+  "scope": "Historical source and selected test records only, no game binaries, no save, no trainer data files; no new rebuild or playtest; earlier checkpoints required for complete build/test.",
+  "files": {
+    ".gitignore": {
+      "sha256": "7653cea80359ad5b05babfafdfa5751a1df7fc6672cdaee19e931e02e2d5cabb",
+      "source": "new import documentation"
+    },
+    "README.md": {
+      "sha256": "3d75cae1f9336aa691e041258a032e9777ebe19577947fb3a46d78376b1bf3f6",
+      "source": "new import documentation"
+    },
+    "analysis/battle_ai_integration/implementation/README.md": {
+      "sha256": "4fead289841e60daa1570b2849b58df53fbb30ef7e73540157fd78ddfd49aa0b",
+      "source": "CP04:analysis/battle_ai_integration/implementation/README.md"
+    },
+    "analysis/battle_ai_integration/implementation/README_CP03.md": {
+      "sha256": "a342776efe3465200147aaf8d4bf766623bc696ddb7e1ee41f55bf4654f6336d",
+      "source": "CP04:analysis/battle_ai_integration/implementation/README_CP03.md"
+    },
+    "analysis/battle_ai_integration/implementation/README_CP04.md": {
+      "sha256": "b41ee347e3458d7d2b0b6d63db23e528f44fc0c3c2eb4827940e912cdb8a9ede",
+      "source": "CP04:analysis/battle_ai_integration/implementation/README_CP04.md"
+    },
+    "analysis/battle_ai_integration/implementation/build_manifest.json": {
+      "sha256": "3f4605a3c836154e47cf640cd504cf86cf609cfe0c2f0d155d89453c360e62ee",
+      "source": "CP04:analysis/battle_ai_integration/implementation/build_manifest.json"
+    },
+    "analysis/battle_ai_integration/implementation/check_damage.py": {
+      "sha256": "95167481a0c53fd941fbc41c52337042561fb5e688a632610bb9fb74dd9362e4",
+      "source": "CP04:analysis/battle_ai_integration/implementation/check_damage.py"
+    },
+    "analysis/battle_ai_integration/implementation/check_package.py": {
+      "sha256": "276c59ba231d205b57f733d810c48338e6c1189564c5f369a2e78d1028edc2d9",
+      "source": "CP04:analysis/battle_ai_integration/implementation/check_package.py"
+    },
+    "analysis/battle_ai_integration/implementation/check_regression.py": {
+      "sha256": "cccb1dd53296fc4a3bcfbff89141df403690314d09f74ed5d59dc7761199b59f",
+      "source": "CP04:analysis/battle_ai_integration/implementation/check_regression.py"
+    },
+    "analysis/battle_ai_integration/implementation/check_sucker.py": {
+      "sha256": "aa2badf8689fe141c58052e309f86916b72635dc67116057edcc0477376a9b13",
+      "source": "CP04:analysis/battle_ai_integration/implementation/check_sucker.py"
+    },
+    "analysis/battle_ai_integration/implementation/check_tactics.py": {
+      "sha256": "cffcf1776dbc8d502aaccb1df4f352c345dd42d0a7de4ffee20227c11b78aff2",
+      "source": "CP04:analysis/battle_ai_integration/implementation/check_tactics.py"
+    },
+    "analysis/battle_ai_integration/implementation/damage_results.json": {
+      "sha256": "e1cc14f7a37ed76992b6443811b5d9156f74a91b1c4ba3df852a84b87e124825",
+      "source": "CP04:analysis/battle_ai_integration/implementation/damage_results.json"
+    },
+    "analysis/battle_ai_integration/implementation/regression/package_results.json": {
+      "sha256": "f463327a816c3a3bb859c862201ffd174329e5999d93994d236358fbfcd12502",
+      "source": "CP04:analysis/battle_ai_integration/implementation/regression/package_results.json"
+    },
+    "analysis/battle_ai_integration/implementation/sucker_results.json": {
+      "sha256": "19e79768feaf5b6e0545db346ce53b8d22d746a21ad6e9c9780290e538c18d39",
+      "source": "CP04:analysis/battle_ai_integration/implementation/sucker_results.json"
+    },
+    "analysis/battle_ai_integration/implementation/tactics_results.json": {
+      "sha256": "60d2563653329d8f01eefb5a9654cf0a5fd09f86894a43db8f81c8dbfef3db6b",
+      "source": "CP04:analysis/battle_ai_integration/implementation/tactics_results.json"
+    },
+    "analysis/battle_ai_integration/implementation/work/addon.ld": {
+      "sha256": "0f22177d926a8127b08d52eada5c9d4bc3f9f58c75d93e2f8c9bee72acf6a89d",
+      "source": "CP04:analysis/battle_ai_integration/implementation/work/addon.ld"
+    },
+    "analysis/battle_ai_integration/implementation/work/build_patch.py": {
+      "sha256": "cf0a601a1b3ecdbe5ce8e431ede1194cf6837f9be2bb598e9636c8d1a80184bf",
+      "source": "CP04:analysis/battle_ai_integration/implementation/work/build_patch.py"
+    },
+    "analysis/battle_ai_integration/implementation/work/bw2_adapter.c": {
+      "sha256": "559f70366350cf9aeaadcddb60af381faefe6e193c33239de9f409b12e10aef0",
+      "source": "CP04:analysis/battle_ai_integration/implementation/work/bw2_adapter.c"
+    },
+    "analysis/battle_ai_integration/implementation/work/compile_addon.py": {
+      "sha256": "d07f2c2f83361d9ae06676d47ea606997b52b53efdcebe5f363bf8faf12487e8",
+      "source": "CP04:analysis/battle_ai_integration/implementation/work/compile_addon.py"
+    },
+    "analysis/battle_ai_integration/implementation/work/elf32.py": {
+      "sha256": "30d950e3cad1686655badb69573efa664367f2a0075243a81d1042e5537eedd5",
+      "source": "CP04:analysis/battle_ai_integration/implementation/work/elf32.py"
+    },
+    "analysis/battle_ai_integration/implementation/work/hooks.S": {
+      "sha256": "88a9b72baef640b272f2abf26e51a86439cdc797a9437c75ec75a0a7ceefca34",
+      "source": "CP04:analysis/battle_ai_integration/implementation/work/hooks.S"
+    },
+    "analysis/battle_ai_integration/implementation/work/native_hooks.py": {
+      "sha256": "f2b907a66c0607f1c9ddc19de2af04955956112d1926af9edd0283692bd875c2",
+      "source": "CP04:analysis/battle_ai_integration/implementation/work/native_hooks.py"
+    },
+    "analysis/battle_ai_integration/implementation/work/r10_score_context.h": {
+      "sha256": "fb720d429f8c56927b666c0cc0f8b9413eb8eabb42f2c6f4ecfbb2d60977f74f",
+      "source": "CP04:analysis/battle_ai_integration/implementation/work/r10_score_context.h"
+    },
+    "analysis/battle_ai_integration/implementation/work/r12_sleep_score.h": {
+      "sha256": "eee5b94c8fc74cbaf30e3b0e2936c865c8b99123d37a2bdf29e781596965c314",
+      "source": "CP04:analysis/battle_ai_integration/implementation/work/r12_sleep_score.h"
+    },
+    "analysis/battle_ai_integration/implementation/work/r13_encore_score.h": {
+      "sha256": "475c5222b1547df2bee6b3c5c4175a13b1f3a5ab4dd6e11361f6c767f9fd9a6a",
+      "source": "CP04:analysis/battle_ai_integration/implementation/work/r13_encore_score.h"
+    },
+    "analysis/battle_ai_integration/implementation/work/r15_pivot.h": {
+      "sha256": "2fff2cd7b30e9e036817ba17110c2e7e0e0b17c273a611263682b3165915f4e8",
+      "source": "CP04:analysis/battle_ai_integration/implementation/work/r15_pivot.h"
+    },
+    "analysis/battle_ai_integration/implementation/work/r16_priority_score.h": {
+      "sha256": "4e553af7452dc9c9e93d2105a8d31732cb579d1d425ce779d272af0d05ea3f13",
+      "source": "CP04:analysis/battle_ai_integration/implementation/work/r16_priority_score.h"
+    },
+    "analysis/battle_ai_integration/implementation/work/r16_public_choice.h": {
+      "sha256": "07c4a616e1b17e0007730657728fc929ff38fae1a85ff4486f558ccb1e18aa24",
+      "source": "CP04:analysis/battle_ai_integration/implementation/work/r16_public_choice.h"
+    },
+    "analysis/battle_ai_integration/implementation/work/r16_setup_order.h": {
+      "sha256": "834c593da5c019bb48db7c55e4ccd92e5ea7ffc085f08ed960801042b3c4a1c0",
+      "source": "CP04:analysis/battle_ai_integration/implementation/work/r16_setup_order.h"
+    },
+    "analysis/battle_ai_integration/implementation/work/r16_setup_score.h": {
+      "sha256": "9d1351f7595678909bd84188ccc9281c56db3b3e885a2eba7b6c86745fd1707b",
+      "source": "CP04:analysis/battle_ai_integration/implementation/work/r16_setup_score.h"
+    },
+    "analysis/battle_ai_integration/implementation/work/r16_substitute_score.h": {
+      "sha256": "7f4430be52d74ca3daf4a01cf77b7bf430640b7e16e6ad8ba75dac765e88cc2f",
+      "source": "CP04:analysis/battle_ai_integration/implementation/work/r16_substitute_score.h"
+    },
+    "analysis/battle_ai_integration/implementation/work/r17_damage.h": {
+      "sha256": "3268ff785861cfc6cb60f4f92aebdc83f743ce47872f9bf050b3b33ac54eb11f",
+      "source": "CP04:analysis/battle_ai_integration/implementation/work/r17_damage.h"
+    },
+    "analysis/battle_ai_integration/implementation/work/r17_sucker.h": {
+      "sha256": "83e6a1266ab7d84d23cc006e688f3307f0db124a104e1c803fa9325189abb35b",
+      "source": "CP04:analysis/battle_ai_integration/implementation/work/r17_sucker.h"
+    },
+    "analysis/battle_ai_integration/implementation/work/r17_tactics.h": {
+      "sha256": "0cc2f791da9823df2f4a3ead27141223a29ce4d8b4f3adf70590d80276010390",
+      "source": "CP04:analysis/battle_ai_integration/implementation/work/r17_tactics.h"
+    },
+    "analysis/battle_ai_integration/implementation/work/r3_native.h": {
+      "sha256": "842810d04eb59bb42a11aabee8b7eb3611c27b60f7775cfaa4925163ecb4ec64",
+      "source": "CP04:analysis/battle_ai_integration/implementation/work/r3_native.h"
+    },
+    "analysis/battle_ai_integration/implementation/work/r4_bronzong.h": {
+      "sha256": "dde7f2909a84ed9887794d0d4f33bd7f0f34facc442ce1562211751de2270c48",
+      "source": "CP04:analysis/battle_ai_integration/implementation/work/r4_bronzong.h"
+    },
+    "analysis/battle_ai_integration/implementation/work/r4_encore.h": {
+      "sha256": "97fa24df7c61ef8d946730ad31b801c6f3a94fe778b393c6ad7ebc15af3e6245",
+      "source": "CP04:analysis/battle_ai_integration/implementation/work/r4_encore.h"
+    },
+    "analysis/battle_ai_integration/implementation/work/r4_encore90.h": {
+      "sha256": "1884adce7e6a722b8f02579d2baf45c86ff090530d19b8ee2d65c4951e85dd32",
+      "source": "CP04:analysis/battle_ai_integration/implementation/work/r4_encore90.h"
+    },
+    "analysis/battle_ai_integration/implementation/work/r4_lock.h": {
+      "sha256": "7b24ecba4d05716c4b3ef6a69cfadd8aeb5b74c218e826116b27cfd89e0abc3a",
+      "source": "CP04:analysis/battle_ai_integration/implementation/work/r4_lock.h"
+    },
+    "analysis/battle_ai_integration/implementation/work/r5_attack.h": {
+      "sha256": "a4cb098fc8291a6699952431fbe4bde6e415e4b906c15b36e118b1b9e6ac55b7",
+      "source": "CP04:analysis/battle_ai_integration/implementation/work/r5_attack.h"
+    },
+    "analysis/battle_ai_integration/implementation/work/r5_prevention.h": {
+      "sha256": "38b5ac6107b76c274b442f4518b361ceb0c0d3c4ab37402dbaa4e0ae6182399f",
+      "source": "CP04:analysis/battle_ai_integration/implementation/work/r5_prevention.h"
+    },
+    "analysis/battle_ai_integration/implementation/work/r7_choice_score.h": {
+      "sha256": "2c17d0ba9d7a21f52b876708af918beec37c2a792530fb78304f380369131bf5",
+      "source": "CP04:analysis/battle_ai_integration/implementation/work/r7_choice_score.h"
+    },
+    "analysis/battle_ai_integration/implementation/work/r8_protect_score.h": {
+      "sha256": "dd8a6c078c24318622c6e5edbe2a29d679941cddb5f4fc7657838c78ee937ae3",
+      "source": "CP04:analysis/battle_ai_integration/implementation/work/r8_protect_score.h"
+    },
+    "analysis/battle_ai_integration/implementation/work/r9_recovery_score.h": {
+      "sha256": "8189cbb3c41ffd260fd39136253b3ef5ac95579585e75bdf6e68a204103f66a7",
+      "source": "CP04:analysis/battle_ai_integration/implementation/work/r9_recovery_score.h"
+    },
+    "analysis/battle_ai_integration/implementation/work/shin_core.c": {
+      "sha256": "7c0e487fa8697fdab9575cc9669456e9552d136940d5c2c8fb33f5c1329c06a2",
+      "source": "CP04:analysis/battle_ai_integration/implementation/work/shin_core.c"
+    },
+    "analysis/battle_ai_integration/implementation/work/shin_core.h": {
+      "sha256": "0617c21e5bb0348561df7291ce79fa5926a042a7cd98ef442dfb29478907a52f",
+      "source": "CP04:analysis/battle_ai_integration/implementation/work/shin_core.h"
+    },
+    "analysis/battle_ai_integration/rom_validation/README_CP07.md": {
+      "sha256": "685b2a176c99097815a9c264cba9e4f67c72c6f1b93c345265c9c1384848ac7b",
+      "source": "CP07:analysis/battle_ai_integration/rom_validation/README_CP07.md"
+    },
+    "analysis/battle_ai_integration/rom_validation/repaired/release/nds_layout.py": {
+      "sha256": "817ca18c7bc731ffebcf57b7327a08325ecca8893fc0c7fac7954e28fbec93f4",
+      "source": "CP07:analysis/battle_ai_integration/rom_validation/repaired/release/nds_layout.py"
+    },
+    "analysis/battle_ai_integration/rom_validation/repaired/release/payload.json": {
+      "sha256": "621e0ca04e339f22ccb4b8bbceea34273b77360909a19883a8e6e87f792437f6",
+      "source": "CP07:analysis/battle_ai_integration/rom_validation/repaired/release/payload.json"
+    },
+    "analysis/battle_ai_integration/rom_validation/repaired/release/pwt_battle_ai_candidate.py": {
+      "sha256": "58d9972fa8bca09f7b26cc884700dabef5b2c5c90173ec2f5bf34e827e3bf401",
+      "source": "CP07:analysis/battle_ai_integration/rom_validation/repaired/release/pwt_battle_ai_candidate.py"
+    },
+    "docs/CREDITS.md": {
+      "sha256": "73c4fc28cb3f7ade5e43a05fa6fd7c1a8f228f1a38b1157a5075e68c4bab1b53",
+      "source": "new import documentation"
+    }
+  }
+}

@@ -1,0 +1,286 @@
+[
+  {
+    "build": "Candidate",
+    "case": "switch_204",
+    "command": 3,
+    "player_action_word": 131,
+    "npc_scores": [
+      104,
+      106,
+      0,
+      0
+    ],
+    "test_draws": [
+      204
+    ],
+    "final_npc_move_sent": 33,
+    "old_player_still_active_at_hook": true,
+    "native_targets_attack_and_self": [
+      1,
+      6
+    ]
+  },
+  {
+    "build": "Candidate",
+    "case": "switch_205",
+    "command": 3,
+    "player_action_word": 131,
+    "npc_scores": [
+      104,
+      106,
+      0,
+      0
+    ],
+    "test_draws": [
+      205
+    ],
+    "final_npc_move_sent": 389,
+    "old_player_still_active_at_hook": true,
+    "native_targets_attack_and_self": [
+      1,
+      6
+    ]
+  },
+  {
+    "build": "Candidate",
+    "case": "switch_second",
+    "command": 3,
+    "player_action_word": 259,
+    "npc_scores": [
+      104,
+      106,
+      0,
+      0
+    ],
+    "test_draws": [
+      0
+    ],
+    "final_npc_move_sent": 33,
+    "old_player_still_active_at_hook": true,
+    "native_targets_attack_and_self": [
+      1,
+      6
+    ]
+  },
+  {
+    "build": "Candidate",
+    "case": "status",
+    "command": 1,
+    "player_action_word": 1889,
+    "npc_scores": [
+      104,
+      106,
+      0,
+      0
+    ],
+    "test_draws": [
+      0
+    ],
+    "final_npc_move_sent": 33,
+    "old_player_still_active_at_hook": true,
+    "native_targets_attack_and_self": [
+      1,
+      6
+    ]
+  },
+  {
+    "build": "Candidate",
+    "case": "normal_hit",
+    "command": 1,
+    "player_action_word": 4321,
+    "npc_scores": [
+      104,
+      106,
+      0,
+      0
+    ],
+    "test_draws": [],
+    "final_npc_move_sent": 389,
+    "old_player_still_active_at_hook": true,
+    "native_targets_attack_and_self": [
+      1,
+      6
+    ]
+  },
+  {
+    "build": "Candidate",
+    "case": "faster_priority",
+    "command": 1,
+    "player_action_word": 31457,
+    "npc_scores": [
+      104,
+      106,
+      0,
+      0
+    ],
+    "test_draws": [
+      0
+    ],
+    "final_npc_move_sent": 33,
+    "old_player_still_active_at_hook": true,
+    "native_targets_attack_and_self": [
+      1,
+      6
+    ]
+  },
+  {
+    "build": "Candidate",
+    "case": "feint",
+    "command": 1,
+    "player_action_word": 46689,
+    "npc_scores": [
+      104,
+      106,
+      0,
+      0
+    ],
+    "test_draws": [
+      0
+    ],
+    "final_npc_move_sent": 33,
+    "old_player_still_active_at_hook": true,
+    "native_targets_attack_and_self": [
+      1,
+      6
+    ]
+  },
+  {
+    "build": "Candidate",
+    "case": "fake_out",
+    "command": 1,
+    "player_action_word": 32353,
+    "npc_scores": [
+      104,
+      106,
+      0,
+      0
+    ],
+    "test_draws": [
+      0
+    ],
+    "final_npc_move_sent": 33,
+    "old_player_still_active_at_hook": true,
+    "native_targets_attack_and_self": [
+      1,
+      6
+    ]
+  },
+  {
+    "build": "Candidate",
+    "case": "faster_at_equal_priority",
+    "command": 1,
+    "player_action_word": 12641,
+    "npc_scores": [
+      104,
+      106,
+      0,
+      0
+    ],
+    "test_draws": [
+      0
+    ],
+    "final_npc_move_sent": 33,
+    "old_player_still_active_at_hook": true,
+    "native_targets_attack_and_self": [
+      1,
+      6
+    ]
+  },
+  {
+    "build": "Candidate",
+    "case": "slower_at_equal_priority",
+    "command": 1,
+    "player_action_word": 12641,
+    "npc_scores": [
+      104,
+      106,
+      0,
+      0
+    ],
+    "test_draws": [],
+    "final_npc_move_sent": 389,
+    "old_player_still_active_at_hook": true,
+    "native_targets_attack_and_self": [
+      1,
+      6
+    ]
+  },
+  {
+    "build": "Candidate",
+    "case": "exact_tie",
+    "command": 1,
+    "player_action_word": 12641,
+    "npc_scores": [
+      104,
+      106,
+      0,
+      0
+    ],
+    "test_draws": [],
+    "final_npc_move_sent": 389,
+    "old_player_still_active_at_hook": true,
+    "native_targets_attack_and_self": [
+      1,
+      6
+    ]
+  },
+  {
+    "build": "Candidate",
+    "case": "item",
+    "command": 2,
+    "player_action_word": 2178,
+    "npc_scores": [
+      104,
+      106,
+      0,
+      0
+    ],
+    "test_draws": [],
+    "final_npc_move_sent": 389,
+    "old_player_still_active_at_hook": true,
+    "native_targets_attack_and_self": [
+      1,
+      6
+    ]
+  },
+  {
+    "build": "Candidate",
+    "case": "depleted_pp",
+    "command": 3,
+    "player_action_word": 131,
+    "npc_scores": [
+      104,
+      106,
+      0,
+      0
+    ],
+    "test_draws": [],
+    "final_npc_move_sent": 389,
+    "old_player_still_active_at_hook": true,
+    "native_targets_attack_and_self": [
+      1,
+      6
+    ]
+  },
+  {
+    "build": "Candidate",
+    "case": "depleted_pp_next",
+    "command": 3,
+    "player_action_word": 131,
+    "npc_scores": [
+      104,
+      106,
+      102,
+      0
+    ],
+    "test_draws": [
+      0
+    ],
+    "final_npc_move_sent": 14,
+    "old_player_still_active_at_hook": true,
+    "native_targets_attack_and_self": [
+      1,
+      6
+    ]
+  }
+]

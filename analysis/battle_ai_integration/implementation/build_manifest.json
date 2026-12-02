@@ -1,0 +1,348 @@
+{
+  "build": "BW2_SHIN_R10_ACTIVATION_ENCORE_TEST_2026-10-23",
+  "gameplay_tested": false,
+  "source_commit": "a7a9b1361e55aaa5afed6b5d14b5e7bd44002179",
+  "elf_sha256": "4f66305d4ec76166078f2ffe5cb4bd433826b82ba324b688bc3186ec5343f857",
+  "files": [
+    {
+      "name": "overlay9_167",
+      "size_before": 190456,
+      "size_after": 190460,
+      "sha256_before": "b98f90491677416172fb088809ff65869aee5db71ef1e40b7e23830f4e084f50",
+      "sha256_after": "d8a2ec9a512a4cf28c6f703e93e092c0eed81d436b38c0e977e0fdbca3a95571"
+    },
+    {
+      "name": "overlay9_170",
+      "size_before": 7100,
+      "size_after": 49272,
+      "sha256_before": "9a5af71160aa7fd2285666b7196c23336ad750608593e4449b39a7315352b8a1",
+      "sha256_after": "6052f76c12ea6172e5886c5321179d5b84307081a2ccb5aa600e0d7a373b4a2a"
+    },
+    {
+      "name": "y9.bin",
+      "size_before": 11008,
+      "size_after": 11008,
+      "sha256_before": "7291fe0c9c59d47921f4dbb4d09762bd6913a16f3edb3a0ac5c457793ba06cd9",
+      "sha256_after": "be13d3254d78af04ee41a619f7856078e937a2cdf58cacb5f65d6bd37f90734e"
+    }
+  ],
+  "hooks": [
+    {
+      "address": "0x219ee8c",
+      "decompressed_offset": "0x500c",
+      "before": "00f0aefc",
+      "after": "fbf79af8",
+      "original_target": "0x219f7ec",
+      "guard_entry": "0x2199fc4",
+      "wrapper": "wrap_complete_inputs",
+      "wrapper_address": "0x218a0ec"
+    },
+    {
+      "address": "0x21b61ac",
+      "decompressed_offset": "0x1c32c",
+      "before": "fff7c4f9",
+      "after": "e3f70aff",
+      "original_target": "0x21b5538",
+      "guard_entry": "0x2199fc4",
+      "wrapper": "wrap_original_ai",
+      "wrapper_address": "0x2189300"
+    },
+    {
+      "address": "0x21a1b3c",
+      "decompressed_offset": "0x7cbc",
+      "before": "1af0f6fb",
+      "after": "f8f742fa",
+      "original_target": "0x21bc32c",
+      "guard_entry": "0x2199fc4",
+      "wrapper": "appearance_shim",
+      "wrapper_address": "0x218265d"
+    },
+    {
+      "address": "0x21a66f4",
+      "decompressed_offset": "0xc874",
+      "before": "00f04ef8",
+      "after": "f3f766fc",
+      "original_target": "0x21a6794",
+      "guard_entry": "0x2199fc4",
+      "wrapper": "wrap_yawn",
+      "wrapper_address": "0x2189e48"
+    },
+    {
+      "address": "0x21b673c",
+      "decompressed_offset": "0x1c8bc",
+      "before": "fff726fe",
+      "after": "e3f742fc",
+      "original_target": "0x21b638c",
+      "guard_entry": "0x2199fc4",
+      "wrapper": "wrap_replacement",
+      "wrapper_address": "0x218b2e0"
+    },
+    {
+      "address": "0x21b671c",
+      "decompressed_offset": "0x1c89c",
+      "before": "fff706fe",
+      "after": "e3f752fc",
+      "original_target": "0x21b632c",
+      "guard_entry": "0x2199fc4",
+      "wrapper": "wrap_pivot_candidates",
+      "wrapper_address": "0x218bb6c"
+    }
+  ],
+  "guard": {
+    "address": "0x2199fc4",
+    "decompressed_offset": "0x144",
+    "size": 60,
+    "sha256": "1ee6edee688d679f7d7c039eb7bb9c7771d00011e0878f30d1c5a8bf3349c3d2"
+  },
+  "overlay167_changed_bytes": 81,
+  "overlay167_allowed_edit_bytes": 84,
+  "overlay170_native_hooks": [
+    {
+      "site": "0x2180dd0",
+      "before": "2bf02cf9",
+      "after": "01f068fc",
+      "symbol": "r17_type_shim",
+      "target": "0x21826a5"
+    },
+    {
+      "site": "0x2181a08",
+      "before": "2af010fb",
+      "after": "00f04cfe",
+      "symbol": "r17_type_shim",
+      "target": "0x21826a5"
+    },
+    {
+      "site": "0x217fda0",
+      "before": "1cf08efb",
+      "after": "02f062fc",
+      "symbol": "prevention_create_shim",
+      "target": "0x2182669"
+    },
+    {
+      "site": "0x218003c",
+      "before": "281c4430",
+      "after": "02f018fb",
+      "symbol": "prevention_score_shim",
+      "target": "0x2182671"
+    },
+    {
+      "site": "0x217ff9a",
+      "before": "02f0cff8",
+      "after": "02f077fb",
+      "symbol": "sleep_begin_shim",
+      "target": "0x218268d"
+    },
+    {
+      "site": "0x2180bd2",
+      "before": "2bf05ffa",
+      "after": "01f05ffd",
+      "symbol": "acrobatics_damage_shim",
+      "target": "0x2182695"
+    },
+    {
+      "site": "0x2180c1a",
+      "before": "2bf03bfa",
+      "after": "01f03bfd",
+      "symbol": "acrobatics_damage_shim",
+      "target": "0x2182695"
+    },
+    {
+      "site": "0x2180ffe",
+      "before": "2bf049f8",
+      "after": "01f049fb",
+      "symbol": "acrobatics_damage_shim",
+      "target": "0x2182695"
+    },
+    {
+      "site": "0x2181aae",
+      "before": "2af0f1fa",
+      "after": "00f0f1fd",
+      "symbol": "acrobatics_damage_shim",
+      "target": "0x2182695"
+    },
+    {
+      "site": "0x2181bfc",
+      "before": "2af04afa",
+      "after": "00f04afd",
+      "symbol": "acrobatics_damage_shim",
+      "target": "0x2182695"
+    },
+    {
+      "site": "0x2181c7e",
+      "before": "2af009fa",
+      "after": "00f009fd",
+      "symbol": "acrobatics_damage_shim",
+      "target": "0x2182695"
+    },
+    {
+      "site": "0x2182216",
+      "before": "29f03dff",
+      "after": "00f03dfa",
+      "symbol": "acrobatics_damage_shim",
+      "target": "0x2182695"
+    },
+    {
+      "site": "0x2182404",
+      "before": "0x21805cd",
+      "after": "0x21826b4",
+      "symbol": "r10_score_command",
+      "target": "0x21826b4",
+      "kind": "command_pointer"
+    },
+    {
+      "site": "0x218249c",
+      "before": "0x2180d6d",
+      "after": "0x2182a2c",
+      "symbol": "sleep_basic_ability",
+      "target": "0x2182a2c",
+      "kind": "command_pointer"
+    },
+    {
+      "site": "0x218248c",
+      "before": "0x2180c65",
+      "after": "0x2182b68",
+      "symbol": "encore_speed_command",
+      "target": "0x2182b68",
+      "kind": "command_pointer"
+    },
+    {
+      "site": "0x21824cc",
+      "before": "0x2180f91",
+      "after": "0x2182e98",
+      "symbol": "substitute_attack_can_faint",
+      "target": "0x2182e98",
+      "kind": "command_pointer"
+    },
+    {
+      "site": "0x2181f04",
+      "before": "071c201c391c00f017f9082139f0f0fc201c391c00f010f90a2139f0e9fc031c0199281c3a1c0096",
+      "after": "011c201c00f018f9071c082139f0f0fc0090381c0a2139f0ebfc031c0199281c009a0096c046c046",
+      "kind": "screen_stat_comparison"
+    }
+  ],
+  "old_bss_materialized_bytes": 32,
+  "addon_start": "0x2182620",
+  "addon_end": "0x21921c0",
+  "addon_size": 64416,
+  "sections": [
+    {
+      "name": ".text",
+      "address": "0x2182620",
+      "size": 59672
+    },
+    {
+      "name": ".rodata",
+      "address": "0x2190f38",
+      "size": 76
+    },
+    {
+      "name": ".data",
+      "address": "0x2190f84",
+      "size": 264
+    },
+    {
+      "name": ".bss",
+      "address": "0x219108c",
+      "size": 4404
+    }
+  ],
+  "diagnostics": {
+    "address": "0x2190f84",
+    "size": 180
+  },
+  "overlays": [
+    {
+      "id": 167,
+      "ram_address": "0x2199e80",
+      "compressed_size_before": 190456,
+      "compressed_size_after": 190460,
+      "ram_size_before": 268480,
+      "ram_size_after": 268480,
+      "bss_before": 10848,
+      "bss_after": 10848,
+      "static_initializer_start": "0x21db5a4",
+      "static_initializer_end": "0x21db5a8",
+      "decompressed_sha256_before": "ee350a83e4e41ed458823980eeb2e81a9fd5eb9bdcc6797300254df9836708f7",
+      "decompressed_sha256_after": "91351536a53f462f352f932584bec2f15beaa037471567983f54b10528f2c591",
+      "header_before": [
+        "0xa7",
+        "0x2199e80",
+        "0x418c0",
+        "0x2a60",
+        "0x21db5a4",
+        "0x21db5a8",
+        "0xa7",
+        "0x302e7f8"
+      ],
+      "header_after": [
+        "0xa7",
+        "0x2199e80",
+        "0x418c0",
+        "0x2a60",
+        "0x21db5a4",
+        "0x21db5a8",
+        "0xa7",
+        "0x302e7fc"
+      ]
+    },
+    {
+      "id": 170,
+      "ram_address": "0x217fd40",
+      "compressed_size_before": 7100,
+      "compressed_size_after": 49272,
+      "ram_size_before": 10432,
+      "ram_size_after": 74880,
+      "bss_before": 32,
+      "bss_after": 0,
+      "static_initializer_start": "0x21825d4",
+      "static_initializer_end": "0x21825d8",
+      "decompressed_sha256_before": "b6be72743c2724bc03423ff984b0c8bcf90d20a0355b24cd7804fcb94f75402b",
+      "decompressed_sha256_after": "2868d0ee0290d103dcc24e997f3ffc62f7ec842c3b8d989ddda1ffd581669c7f",
+      "header_before": [
+        "0xaa",
+        "0x217fd40",
+        "0x28c0",
+        "0x20",
+        "0x21825d4",
+        "0x21825d8",
+        "0xaa",
+        "0x3001bbc"
+      ],
+      "header_after": [
+        "0xaa",
+        "0x217fd40",
+        "0x12480",
+        "0x0",
+        "0x21825d4",
+        "0x21825d8",
+        "0xaa",
+        "0x300c078"
+      ]
+    }
+  ],
+  "y9_changed_offsets": [
+    "0x14fc",
+    "0x1548",
+    "0x1549",
+    "0x154a",
+    "0x154c",
+    "0x155c",
+    "0x155d"
+  ],
+  "overlay170_overlaps_before": [
+    11,
+    36,
+    70,
+    337
+  ],
+  "overlay170_overlaps_after": [
+    11,
+    36,
+    70,
+    337
+  ],
+  "compressed_roundtrip": true,
+  "arm9_sha256_unchanged": "7e1b1c0482aafa9ac085b05ecb771f81b79c9e2f047cf71d10319fe3f0ee2162",
+  "boot_policy": "SDK flags 0x03 and original digest checks preserved; native boot indicator1 path. Other boot/authenticated modes unsupported.",
+  "narc_policy": "No NARC is changed or supplied for replacement."
+}
