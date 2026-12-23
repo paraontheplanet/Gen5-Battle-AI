@@ -51,8 +51,7 @@ Part of the switching core is a direct C port of assembly from [Shin Pokémon Re
 
 ## Use and credit
 
-Original Gen 5 AI code by Para (paraontheplanet) requires clear credit for any reference, port, or integration; no commercial use.
-
+Original Gen 5 AI code by Para (paraontheplanet) is shared for non-commercial reference. Clear credit is required for any reference, port, or derivative work. Please contact the author (via GitHub Issues) before integrating this code into another public ROM hack or release. No commercial use.
 Suggested credit:
 
 > Gen 5 Battle AI by Para (paraontheplanet). Switching core partly ported from Shin Pokémon Red by jojobear13 and contributors.
