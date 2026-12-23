@@ -1,79 +1,34 @@
 {
-  "snapshot": "R17 pre-Boundless; source-only private archive prepared 2026-12-02",
+  "snapshot": "R17 source snapshot (November 2026), public source archive prepared 2026-12-23",
   "historical_checkpoints": {
     "CP04": {
       "sha256": "7c1639910c60ca54bc145b52060bf267ab1affa6dff6cf8f9c235fa93f7fdd44",
-      "file": "PWT_R16_Battle_AI_Integration_CP04_2026-11-27.zip"
-    },
-    "CP07": {
-      "sha256": "9114db5cc7fbd25f3195add553fd83bc0f9e796c9d3dc9b01ec85b5235d3f2cd",
-      "file": "PWT_R16_Battle_AI_Integration_CP07_2026-11-28.zip"
+      "note": "development checkpoint, not published"
     }
   },
-  "verified_optimized_rom_sha256": "bab3a27f90d2b13ddf2df2cd9576682ce7edc10dc105ea274ad5e66a52c30cba",
   "verified_overlay170_sha256": "6052f76c12ea6172e5886c5321179d5b84307081a2ccb5aa600e0d7a373b4a2a",
   "historical_elf_sha256": "4f66305d4ec76166078f2ffe5cb4bd433826b82ba324b688bc3186ec5343f857",
-  "scope": "Historical source and selected test records only, no game binaries, no save, no trainer data files; no new rebuild or playtest; earlier checkpoints required for complete build/test.",
+  "scope": "Historical source and selected test records only. No game binaries, saves or trainer data files. Not rebuilt or retested for this archive.",
   "files": {
     ".gitignore": {
       "sha256": "7653cea80359ad5b05babfafdfa5751a1df7fc6672cdaee19e931e02e2d5cabb",
       "source": "new import documentation"
     },
     "README.md": {
-      "sha256": "3d75cae1f9336aa691e041258a032e9777ebe19577947fb3a46d78376b1bf3f6",
-      "source": "new import documentation"
-    },
-    "analysis/battle_ai_integration/implementation/README.md": {
-      "sha256": "4fead289841e60daa1570b2849b58df53fbb30ef7e73540157fd78ddfd49aa0b",
-      "source": "CP04:analysis/battle_ai_integration/implementation/README.md"
-    },
-    "analysis/battle_ai_integration/implementation/README_CP03.md": {
-      "sha256": "a342776efe3465200147aaf8d4bf766623bc696ddb7e1ee41f55bf4654f6336d",
-      "source": "CP04:analysis/battle_ai_integration/implementation/README_CP03.md"
-    },
-    "analysis/battle_ai_integration/implementation/README_CP04.md": {
-      "sha256": "b41ee347e3458d7d2b0b6d63db23e528f44fc0c3c2eb4827940e912cdb8a9ede",
-      "source": "CP04:analysis/battle_ai_integration/implementation/README_CP04.md"
+      "sha256": "ea9584f7cc336dbcce6bf342c7ccac027841147e87427a66723669f055b0197c",
+      "source": "public archive documentation"
     },
     "analysis/battle_ai_integration/implementation/build_manifest.json": {
       "sha256": "3f4605a3c836154e47cf640cd504cf86cf609cfe0c2f0d155d89453c360e62ee",
       "source": "CP04:analysis/battle_ai_integration/implementation/build_manifest.json"
     },
-    "analysis/battle_ai_integration/implementation/check_damage.py": {
-      "sha256": "95167481a0c53fd941fbc41c52337042561fb5e688a632610bb9fb74dd9362e4",
-      "source": "CP04:analysis/battle_ai_integration/implementation/check_damage.py"
-    },
-    "analysis/battle_ai_integration/implementation/check_package.py": {
-      "sha256": "276c59ba231d205b57f733d810c48338e6c1189564c5f369a2e78d1028edc2d9",
-      "source": "CP04:analysis/battle_ai_integration/implementation/check_package.py"
-    },
-    "analysis/battle_ai_integration/implementation/check_regression.py": {
-      "sha256": "cccb1dd53296fc4a3bcfbff89141df403690314d09f74ed5d59dc7761199b59f",
-      "source": "CP04:analysis/battle_ai_integration/implementation/check_regression.py"
-    },
     "analysis/battle_ai_integration/implementation/check_sucker.py": {
       "sha256": "aa2badf8689fe141c58052e309f86916b72635dc67116057edcc0477376a9b13",
       "source": "CP04:analysis/battle_ai_integration/implementation/check_sucker.py"
     },
-    "analysis/battle_ai_integration/implementation/check_tactics.py": {
-      "sha256": "cffcf1776dbc8d502aaccb1df4f352c345dd42d0a7de4ffee20227c11b78aff2",
-      "source": "CP04:analysis/battle_ai_integration/implementation/check_tactics.py"
-    },
-    "analysis/battle_ai_integration/implementation/damage_results.json": {
-      "sha256": "e1cc14f7a37ed76992b6443811b5d9156f74a91b1c4ba3df852a84b87e124825",
-      "source": "CP04:analysis/battle_ai_integration/implementation/damage_results.json"
-    },
-    "analysis/battle_ai_integration/implementation/regression/package_results.json": {
-      "sha256": "f463327a816c3a3bb859c862201ffd174329e5999d93994d236358fbfcd12502",
-      "source": "CP04:analysis/battle_ai_integration/implementation/regression/package_results.json"
-    },
     "analysis/battle_ai_integration/implementation/sucker_results.json": {
       "sha256": "19e79768feaf5b6e0545db346ce53b8d22d746a21ad6e9c9780290e538c18d39",
       "source": "CP04:analysis/battle_ai_integration/implementation/sucker_results.json"
-    },
-    "analysis/battle_ai_integration/implementation/tactics_results.json": {
-      "sha256": "60d2563653329d8f01eefb5a9654cf0a5fd09f86894a43db8f81c8dbfef3db6b",
-      "source": "CP04:analysis/battle_ai_integration/implementation/tactics_results.json"
     },
     "analysis/battle_ai_integration/implementation/work/addon.ld": {
       "sha256": "0f22177d926a8127b08d52eada5c9d4bc3f9f58c75d93e2f8c9bee72acf6a89d",
@@ -199,25 +154,9 @@
       "sha256": "0617c21e5bb0348561df7291ce79fa5926a042a7cd98ef442dfb29478907a52f",
       "source": "CP04:analysis/battle_ai_integration/implementation/work/shin_core.h"
     },
-    "analysis/battle_ai_integration/rom_validation/README_CP07.md": {
-      "sha256": "685b2a176c99097815a9c264cba9e4f67c72c6f1b93c345265c9c1384848ac7b",
-      "source": "CP07:analysis/battle_ai_integration/rom_validation/README_CP07.md"
-    },
-    "analysis/battle_ai_integration/rom_validation/repaired/release/nds_layout.py": {
-      "sha256": "817ca18c7bc731ffebcf57b7327a08325ecca8893fc0c7fac7954e28fbec93f4",
-      "source": "CP07:analysis/battle_ai_integration/rom_validation/repaired/release/nds_layout.py"
-    },
-    "analysis/battle_ai_integration/rom_validation/repaired/release/payload.json": {
-      "sha256": "621e0ca04e339f22ccb4b8bbceea34273b77360909a19883a8e6e87f792437f6",
-      "source": "CP07:analysis/battle_ai_integration/rom_validation/repaired/release/payload.json"
-    },
-    "analysis/battle_ai_integration/rom_validation/repaired/release/pwt_battle_ai_candidate.py": {
-      "sha256": "58d9972fa8bca09f7b26cc884700dabef5b2c5c90173ec2f5bf34e827e3bf401",
-      "source": "CP07:analysis/battle_ai_integration/rom_validation/repaired/release/pwt_battle_ai_candidate.py"
-    },
     "docs/CREDITS.md": {
-      "sha256": "73c4fc28cb3f7ade5e43a05fa6fd7c1a8f228f1a38b1157a5075e68c4bab1b53",
-      "source": "new import documentation"
+      "sha256": "d7d29411bd3d6e72d49c36b948e2e05951ac00e9f76384fa94495a673e559d24",
+      "source": "public archive documentation"
     }
   }
 }
